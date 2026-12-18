@@ -1,0 +1,7 @@
+.row td {
+  border-top: 1px solid var(--line);
+}
+
+.outOfStock {
+  color: var(--danger);
+}
